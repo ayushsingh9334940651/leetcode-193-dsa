@@ -4,7 +4,7 @@ class Solution {
       int max=0;
       for(int ele:freq){
         max=Math.max(ele,max);
-        if(ele>0) min=Math.min(ele,min);
+        if(ele>0 && min!=1) min=Math.min(ele,min);
       }
       return max-min;
     }
