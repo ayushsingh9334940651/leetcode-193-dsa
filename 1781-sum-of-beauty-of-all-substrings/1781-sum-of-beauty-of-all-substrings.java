@@ -15,7 +15,7 @@ class Solution {
         for(int j=i;j<s.length();j++){
           int indx=s.charAt(j)-'a';
           freq[indx]++;
-          ans+=beautyvalue(freq);
+          if(j-i>=2)  ans+=beautyvalue(freq);
         }
      }
      return ans;
