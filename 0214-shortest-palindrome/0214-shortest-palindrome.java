@@ -12,7 +12,6 @@ class Solution {
             if(len==0) i++;
             else  len=lps[len-1];
         }
-       
       }
        return lps;
     }
@@ -20,16 +19,9 @@ class Solution {
       int n=s.length();
        String rev = new StringBuilder(s).reverse().toString();
          String temp = s + "#" + rev;
-         int lps[] = lpsform(temp);
-         for(int k=0;k<lps.length;k++){
-            System.out.print(lps[k]+" ");
-         }
-         int longest = lps[temp.length()-1];
-      StringBuilder ans=new StringBuilder();
-       for(int i = n-1; i >= longest; i--){
-            ans.append(s.charAt(i));
-        }
-        ans.append(s);
-    return ans.toString();
+        int lps[] = lpsform(temp);
+         //for(int k=0;k<lps.length;k++)    System.out.print(lps[k]+" ");
+       int longest = lps[temp.length()-1];
+       return rev.substring(0,n-longest)+s;
     }
 }
