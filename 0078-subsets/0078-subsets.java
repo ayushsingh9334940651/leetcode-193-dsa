@@ -8,7 +8,7 @@ class Solution {
       solution(nums,ans,help,i+1);
       help.remove(help.size()-1);
       solution(nums,ans,help,i+1);
-      return;
+
     }
     public List<List<Integer>> subsets(int[] nums) {
         ArrayList<List<Integer>> ans=new ArrayList<>();
